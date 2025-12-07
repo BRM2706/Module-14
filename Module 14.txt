@@ -1,0 +1,8 @@
+What is a generic:
+A generic in Java allows a class or method to operate on different data types while guaranteeing type safety at compile time. It lets you write reusable code without knowing the exact data type ahead of time.
+
+In which situation/set-up is recursion best avoided:
+Recursion should be avoided when the problem requires very large number of calls because it can cause stack overflow errors. It’s also less efficient when the same sub-problems are solved repeatedly, leading to exponential time complexity.
+
+When would we prefer throwable over try/catch:
+We prefer using throws in method signatures when we want to pass exception handling responsibility to a higher level caller. This keeps methods clean and avoids cluttering logic with many try/catch blocks.
